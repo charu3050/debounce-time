@@ -1,0 +1,19 @@
+<h1>App Component!</h1>
+<h2>Fork this before doing any work</h2>
+
+<input
+  type="text"
+  [formControl]="searchControl"
+  placeholder="search github users"
+/>
+
+<span *ngIf="loading">Loading</span>
+<span *ngIf="error">error</span>
+
+  <ul>
+    <li *ngFor="let user of users">
+      <img [src]="user.avatar_url" width="30" height="30">
+      <a [href]="user.html_url" target="_blank">{{ user.login }}</a>
+    </li>
+  </ul>
+
